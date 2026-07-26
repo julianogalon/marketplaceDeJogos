@@ -20,7 +20,8 @@ def run_all_doctests():
         'src.data.csv_importador',           # Módulo de importação de CSV
         'src.analysis.monetizacao',          # Módulo de análise de monetização
         'src.analysis.ano_lancamento',       # Módulo de análise de lançamento por ano
-        'src.analysis.plataforma_os'         # Módulo de análise de plataforma de SO
+        'src.analysis.plataforma_os',        # Módulo de análise de plataforma de SO
+        'tools.bing_imagem_diaria'           # Utilitário da imagem diária do Bing
     ]
     total_failures = 0
     total_tests = 0
